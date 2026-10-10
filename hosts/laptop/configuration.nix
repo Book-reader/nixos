@@ -113,6 +113,8 @@
 		gparted
 		xhost
 		# auto-cpufreq
+		# hicolor-icon-theme
+		adwaita-icon-theme
 		papirus-icon-theme
 		grim
 		slurp
@@ -145,8 +147,6 @@
 		wakatime-cli
 
 		# nur.repos.ataraxiasjel.waydroid-script
-
-		gdu
 		imagemagick # I like magick
 
 		wmname # because java is stupid and apps like ghidra render blank windows unless I run `wmname LG3D`

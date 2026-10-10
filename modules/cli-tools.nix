@@ -18,12 +18,17 @@
 		man-pages
 		man-pages-posix
 		# Fix build failure: https://github.com/NixOS/nixpkgs/issues/522307
-		(pipx.overridePythonAttrs {doCheck = false;})
+		# (pipx.overridePythonAttrs {doCheck = false;})
+		pipx
 		zip
 		unzip
 		bat
 		tree
 		fd
 		ripgrep
+		tldr
+		gdu
+		unar
+		zoxide
 	];
 }

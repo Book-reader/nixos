@@ -42,6 +42,7 @@
 				system = builtins.currentSystem;
 				specialArgs = let hostname = "NixOS-PC"; in { inherit inputs username hostname locale/* home-manager*/; };
 				modules = [
+					./modules/fix-ibus-niri.nix
 					pkgsOverride
 					# nur.modules.nixos.default
 					./hosts/laptop/configuration.nix
