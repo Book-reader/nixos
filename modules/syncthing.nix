@@ -20,7 +20,7 @@
 				};
 			};
 			rescanIntervalS = (6 * 60 * 60); # do a full rescan every 6 hours
-			cleanupIntervalS = (1 * 60 * 60);
+			cleanupIntervalS = (3 * 60 * 60);
 		} // extra;
 	in {
 		enable = true;

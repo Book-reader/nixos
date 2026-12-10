@@ -30,5 +30,7 @@
 		gdu
 		unar
 		zoxide
+		rustic
+		glab
 	];
 }

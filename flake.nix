@@ -59,6 +59,7 @@
 					./modules/ime.nix
 					# home-manager.nixosModules.home-manager
 					# home-manager-config
+					#./modules/tmp-ssh.nix
 				];
 			};
 			NixOS-NUC = nixpkgs.lib.nixosSystem {
