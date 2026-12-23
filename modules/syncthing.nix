@@ -43,7 +43,9 @@
 			};
 			folders = {
 				# "git" = folder "git" {};
-				# "code" = folder "code" {};
+				"code" = folder "code" {
+					ignorePatterns = [ "samba/st", "build/", "bin/" ];
+				};
 				"PrismLauncher" = folder ".local/share/PrismLauncher" {};
 				"Vintage Story" = folder ".var/app/at.vintagestory.VintageStory/config/VintagestoryData" {
 					ignorePatterns = [ "clientsettings.json" ];

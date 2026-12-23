@@ -50,7 +50,7 @@
 					./modules/cli-tools.nix
 					./modules/gui-programs.nix
 					./modules/niri.nix
-					./modules/folding-at-home.nix
+					#./modules/folding-at-home.nix
 					./modules/base.nix
 					./modules/networking.nix
 					./modules/cpufreq.nix
@@ -59,7 +59,7 @@
 					./modules/ime.nix
 					# home-manager.nixosModules.home-manager
 					# home-manager-config
-					#./modules/tmp-ssh.nix
+					./modules/tmp-ssh.nix
 				];
 			};
 			NixOS-NUC = nixpkgs.lib.nixosSystem {
@@ -70,7 +70,7 @@
 					./hosts/nuc/configuration.nix
 					./modules/user.nix
 					./modules/cli-tools.nix
-					./modules/folding-at-home.nix
+					#./modules/folding-at-home.nix
 
 				];
 			};

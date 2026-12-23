@@ -159,6 +159,8 @@
 		# jetbrains.idea-oss
 		lunatask
 		zathura
+
+		librewolf
 	];
 
 	# Some programs need SUID wrappers, can be configured further or are
@@ -207,6 +209,7 @@
 	};
 	services.saned.enable = true;
 	services.upower.enable = true;
+	services.fwupd.enable = true;
 
 	# services.syncthing = let
 	# 	devices = import /home/user/.config/syncthing/config.nix;
