@@ -44,9 +44,25 @@ in
 		];
 	};
 	hardware.amdgpu.opencl.enable = true;
-	systemd.tmpfiles.rules = [
-		"L+    /opt/rocm/hip   -    -    -     -    ${pkgs.rocmPackages.clr}"
+	systemd.tmpfiles.rules =
+	let
+		rocmEnv = pkgs.symlinkJoin {
+			name = "rocm-combined";
+			paths = with pkgs.rocmPackages; [
+				rocblas
+				hipblas
+				clr
+			];
+		};
+	in
+	[
+		"L+    /opt/rocm   -    -    -     -    ${rocmEnv}"
+		"L+    /opt/amdgpu/share/libdrm/amdgpu.ids   -    -    -     -    ${pkgs.libdrm}/share/libdrm/amdgpu.ids"
 	];
+	# systemd.tmpfiles.rules = [
+	# 	"L+    /opt/rocm/hip   -    -    -     -    ${pkgs.rocmPackages.clr}"
+	# 	"L+    /opt/amdgpu/share/libdrm/amdgpu.ids   -    -    -     -    ${pkgs.libdrm}/share/libdrm/amdgpu.ids"
+	# ];
 
 	# Use the systemd-boot EFI boot loader.
 	boot.loader.systemd-boot.enable = true;
@@ -182,6 +198,10 @@ in
 
 		fahclient
 		wireguard-tools
+
+		xwayland-satellite
+		wakatime-cli
+		python3
 	];
 
 	# systemd.services.syncthing.environment.STNODEFAULTFOLDER = "true";
