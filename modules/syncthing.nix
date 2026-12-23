@@ -44,7 +44,7 @@
 			folders = {
 				# "git" = folder "git" {};
 				"code" = folder "code" {
-					ignorePatterns = [ "samba/st" "(?d)build/" "(?d)bin/" "asklyphe/database" ];
+					ignorePatterns = [ "samba/st" "(?d)build/" "(?d)bin/" "asklyphe/database" "lifeblood/**/mount" ];
 				};
 				"PrismLauncher" = folder ".local/share/PrismLauncher" {};
 				"Vintage Story" = folder ".var/app/at.vintagestory.VintageStory/config/VintagestoryData" {
