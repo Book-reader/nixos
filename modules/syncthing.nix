@@ -52,6 +52,7 @@
 				};
 				"Lutris" = folder ".var/app/net.lutris.Lutris/data" {};
 				"Lutris Games" = folder "Documents/games" {};
+				"Music" = folder "Music" {};
 			};
 		};
 	};
